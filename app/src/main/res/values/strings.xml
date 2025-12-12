@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Auto Collection</string>
+    <string name="add_car">Add New Car</string>
+    <string name="edit_car">Edit Car</string>
+</resources>

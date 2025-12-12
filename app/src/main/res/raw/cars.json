@@ -1,0 +1,136 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "year": 2023,
+      "price": 25000,
+      "color": "Black",
+      "fuelType": "Gasoline",
+      "horsepower": 203,
+      "imageUrl": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 2,
+      "manufacturer": "Toyota",
+      "model": "Corolla",
+      "year": 2023,
+      "price": 22000,
+      "color": "White",
+      "fuelType": "Hybrid",
+      "horsepower": 169,
+      "imageUrl": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 3,
+      "manufacturer": "Toyota",
+      "model": "RAV4",
+      "year": 2023,
+      "price": 28000,
+      "color": "Blue",
+      "fuelType": "Hybrid",
+      "horsepower": 219,
+      "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 4,
+      "manufacturer": "Volkswagen",
+      "model": "Golf",
+      "year": 2023,
+      "price": 23000,
+      "color": "Red",
+      "fuelType": "Gasoline",
+      "horsepower": 147,
+      "imageUrl": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 5,
+      "manufacturer": "Volkswagen",
+      "model": "Passat",
+      "year": 2023,
+      "price": 29000,
+      "color": "Gray",
+      "fuelType": "Diesel",
+      "horsepower": 190,
+      "imageUrl": "https://images.unsplash.com/photo-1563720223488-8f2f62a6e71a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 6,
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan",
+      "year": 2023,
+      "price": 32000,
+      "color": "Silver",
+      "fuelType": "Gasoline",
+      "horsepower": 184,
+      "imageUrl": "https://images.unsplash.com/photo-1563720223488-8f2f62a6e71a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 7,
+      "manufacturer": "Volkswagen",
+      "model": "Polo",
+      "year": 2023,
+      "price": 19000,
+      "color": "Yellow",
+      "fuelType": "Gasoline",
+      "horsepower": 95,
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 8,
+      "manufacturer": "BMW",
+      "model": "3 Series",
+      "year": 2023,
+      "price": 42000,
+      "color": "Black",
+      "fuelType": "Gasoline",
+      "horsepower": 255,
+      "imageUrl": "https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 9,
+      "manufacturer": "BMW",
+      "model": "X5",
+      "year": 2023,
+      "price": 65000,
+      "color": "White",
+      "fuelType": "Diesel",
+      "horsepower": 286,
+      "imageUrl": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 10,
+      "manufacturer": "BMW",
+      "model": "5 Series",
+      "year": 2023,
+      "price": 55000,
+      "color": "Blue",
+      "fuelType": "Hybrid",
+      "horsepower": 288,
+      "imageUrl": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    },
+    {
+      "id": 11,
+      "manufacturer": "BMW",
+      "model": "X3",
+      "year": 2023,
+      "price": 48000,
+      "color": "Gray",
+      "fuelType": "Gasoline",
+      "horsepower": 248,
+      "imageUrl": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "isFavorite": false
+    }
+  ]
+}
